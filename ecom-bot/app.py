@@ -1,3 +1,7 @@
+#
+#Решил игнорить варнинги пока - лень лезть в документацию
+#
+
 import os
 import json
 from pathlib import Path
